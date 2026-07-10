@@ -28,12 +28,6 @@ const Header = () => {
 
           <p>Search Modal</p>
 
-          {/* <Link
-            href="/coins"
-            className={cn('nav-link', {
-              'is-active': pathname === '/coins',
-            })}
-          > */}
            <Link
             href="/coins"
             className={cn('nav-link', {
